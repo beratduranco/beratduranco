@@ -1,16 +1,14 @@
-## Hi there 👋
+# Berat Duran
 
-<!--
-**beratduranco/beratduranco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Engineering Focus
 
-Here are some ideas to get you started:
+I apply marine engineering principles to commercial and operational analysis in shipping, with a focus on emissions and cost modeling. I implement foundational machine learning algorithms from scratch and develop AI agent workflows to automate repeatable tasks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Stack
+
+- Python and NumPy for numerical computing and [from-scratch algorithm implementations](https://github.com/beratduranco/ai-algorithms-from-scratch).
+
+## Current Work and Links
+
+- Maritime analytics focused on shipping emissions and operating costs.
+- Autonomous AI agent workflows and AI-assisted platform development at [Tiqly.co](https://tiqly.co).
